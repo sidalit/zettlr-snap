@@ -46,6 +46,7 @@ apps:
       - browser-support
       - home
       - network
+      - network-status
       - removable-media
     environment:
       # On KDE Plasma Electron would call kioclient, which the snap lacks.
