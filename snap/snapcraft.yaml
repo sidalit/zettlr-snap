@@ -1,6 +1,6 @@
 name: zettlr
 base: core26
-version: '4.9.0'
+version: '4.11.1'
 title: Zettlr
 icon: snap/gui/zettlr.png
 summary: Markdown editor and publication workbench for academic writing
@@ -66,11 +66,11 @@ parts:
   pandoc:
     plugin: dump
     source:
-      - to amd64: https://github.com/jgm/pandoc/releases/download/3.12.1/pandoc-3.12.1-linux-amd64.tar.gz
-      - to arm64: https://github.com/jgm/pandoc/releases/download/3.12.1/pandoc-3.12.1-linux-arm64.tar.gz
+      - to amd64: https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-linux-amd64.tar.gz
+      - to arm64: https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-linux-arm64.tar.gz
     source-checksum:
-      - to amd64: sha256/d0c90410e90204c9ca83b8539fac5c7aed01fd537207e4585849f8abc5df20b8
-      - to arm64: sha256/445d96fd08801fe636cab1158b4f017ee320ac3b7446328b4fe2f902117b19b9
+      - to amd64: sha256/c5f4720cdefb3f7bdc5d07202ef579feef0d1370773c873804dd8fdaa8c4f1b8
+      - to arm64: sha256/c692f3d78a415741bbbac4cdbbbe26fa7edca1f43d2301b982fbf4009cc8cf7f
     build-packages:
       - ca-certificates
       - curl
