@@ -8,19 +8,21 @@ description: |
   Zettlr is a Markdown editor for researchers, students, journalists and
   authors. It combines a focused editor with Zettelkasten links and tags,
   citations from Zotero, JabRef or any CSL JSON or BibTeX library, projects,
-  snippets, full-text search and spell checking.
+  snippets, full-text search and spell checking. It imports and exports HTML,
+  Word, OpenDocument, LaTeX, reveal.js and other formats.
 
-  The bundled Pandoc imports and exports HTML, Word, OpenDocument, LaTeX,
-  reveal.js and other formats. The Simple PDF profile exports PDF files
-  without further software; the XeLaTeX PDF profile needs a TeX
-  distribution, which the snap does not include.
+  **Requirements**
 
-  Launch Zettlr from the application menu or run zettlr. It opens files in
-  your home directory. To use removable media (/media, /mnt), run:
+  The Simple PDF profile exports PDF files without further software. The
+  XeLaTeX PDF profile needs a TeX distribution, which is not included.
 
-     sudo snap connect zettlr:removable-media
+  **Getting started**
 
-  Updates are managed by snapd.
+  Open Zettlr from your application menu and open a file or a folder of notes.
+
+  **Access**
+
+  Zettlr can open files in your home directory.
 license: GPL-3.0-only
 grade: stable
 confinement: strict
